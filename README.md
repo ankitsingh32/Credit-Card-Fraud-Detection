@@ -1,85 +1,29 @@
-# Credit Card Fraud Detection System
+# Credit Card Fraud Detection
 
-This project is focused on building a machine learning model to detect fraudulent credit card transactions. The model analyzes transactional patterns and flags suspicious activities to help reduce financial fraud.
+A Python machine-learning project for classifying legitimate and fraudulent transactions in the Kaggle credit-card dataset.
 
-## 🔍 Overview
+## Dataset
 
-Credit card fraud is a significant issue in the financial sector, causing billions in losses annually. This project uses machine learning to classify transactions as either legitimate or fraudulent based on historical data.
+The project README describes the dataset as 284,807 European card transactions from September 2013, with 492 fraudulent records and 30 anonymized features. The repository includes creditcard.csv; Git LFS may be required to retrieve the full data file.
 
-## 📊 Dataset
+## What the project covers
 
-- The dataset used in this project is from [Kaggle: Credit Card Fraud Detection](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud).
-- It contains transactions made by European cardholders in September 2013.
-- Total Records: 284,807 transactions  
-- Fraudulent Transactions: 492  
-- Features: 30 (anonymized due to confidentiality — PCA transformed)  
-- Label: `Class` → 0 (Non-Fraud), 1 (Fraud)
+- Preprocessing and feature scaling
+- Experiments with Logistic Regression, Decision Tree, Random Forest, and optional XGBoost
+- Evaluation with precision, recall, F1, confusion matrix, and ROC-AUC
 
-## 🧠 Features
+For an imbalanced dataset, accuracy alone can be misleading. Review precision and recall in the scripts when comparing models.
 
-- Data preprocessing & handling class imbalance
-- Feature scaling and transformation
-- Model training using:
-  - Logistic Regression
-  - Random Forest
-  - Decision Tree
-  - XGBoost (optional)
-- Evaluation metrics:
-  - Accuracy
-  - Precision, Recall, F1-Score
-  - Confusion Matrix
-  - ROC-AUC Curve
+## Run locally
 
-## 🛠️ Tech Stack
+    git clone https://github.com/ankitsingh32/Credit-Card-Fraud-Detection.git
+    cd Credit-Card-Fraud-Detection
+    git lfs pull
+    python -m venv .venv
 
-- Python
-- Pandas, NumPy
-- Scikit-learn
-- Matplotlib, Seaborn
-- Git & GitHub
-- Git LFS (for handling large datasets)
+Activate the environment, then install dependencies and run a model script:
 
-## 🚀 How to Run
+    python -m pip install pandas numpy scikit-learn matplotlib seaborn xgboost
+    python "Credit Card Fraud Detection model 1.py"
 
-1. **Clone the repository**  
-   ```bash
-   git clone https://github.com/ankitsingh32/Credit-Card-Fraud-Detection.git
-   cd Credit-Card-Fraud-Detection
-2. **Install dependencies**
-   It’s recommended to use a virtual environment:
-   ```bash
-   pip install -r requirements.txt
-3. **Run the script**
-   ```bash
-   python "Credit Card Fraud Detection model 1.py"
-
-## 📁 Project Structure
-```bash
-Credit-Card-Fraud-Detection/
-│
-├── creditcard.csv                  # Dataset (Git LFS tracked)
-├── Credit Card Fraud Detection model 1.py
-├── Credit Card Fraud Detection model 2.py
-├── .gitattributes                  # Git LFS configuration
-├── README.md
-└── requirements.txt                # Python dependencies#
-```
-### 📌 Notes
-Dataset is large (>100MB). Make sure Git LFS is installed.
-Class imbalance is handled using under-sampling or SMOTE (Synthetic Minority Over-sampling Technique).
-
-### 📄 License
-This project is open-source and available under the MIT License.
-
-yaml
-
-
----
-
-### ✅ Want it with badges or visuals?
-
-I can add:
-- Shields.io badges (build, license, etc.)
-- ROC/AUC Curve or confusion matrix image
-- Links to Colab or Jupyter notebooks  
-Let me know if you want a more visual or professional GitHub-style version.
+The scripts may use different dependencies; check the imports in the selected script before running it.
